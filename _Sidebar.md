@@ -9,5 +9,5 @@
   - [[Serializing a routing graph]]
 1. **Rendering**
   - [[A getting started example]]
-  - [[Loading data for rendering]]
+  - [[Loading data for rendering for rendering]]
   - [[Serializing data for rendering]]

@@ -5,7 +5,7 @@ Routing is native to OsmSharp and one of the core features. We recommend using O
 
 // create a router instance from a pbf-source.
 var router = Router.CreateLiveFrom(
-    new PBFOsmStreamSource(new FileInfo("kempen.osm.pbf").OpenRead()),
+    new PBFOsmStreamSource(new FileInfo("your-region.osm.pbf").OpenRead()),
         new OsmRoutingInterpreter());
 
 // hook points to the route-network.

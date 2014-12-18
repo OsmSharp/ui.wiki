@@ -18,7 +18,8 @@ All platforms have similar features except for Windows Phone. On Windows Phone n
 
 OsmSharp is not just the code project alone there are some related project here on GitHub:
 
-* [OsmSharp.Service.Tiles](https://github.com/OsmSharp/OsmSharp.Service.Tiles): A tile rendering service with self-hosting or as a dependency in a web application.
+* [OsmSharp.Service.Tiles](https://github.com/OsmSharp/OsmSharp.Service.Tiles): A tile rendering webservice with self-hosting or as a dependency in a web application.
 * [GTFS](https://github.com/OsmSharp/GTFS): A module for reading/writing [GTFS](https://developers.google.com/transit/gtfs/). This is a preparation for the upcoming release of a public transit routing module.
 * [OsmSharpDataProcessor](https://github.com/OsmSharp/OsmSharpDataProcessor): A command-line utility to process OpenStreetMap-data or to generate files to use with OsmSharp. This tool can be used to create offline map files for mobile.
 * [OsmSharp.Routing.Shape](https://github.com/OsmSharp/OsmSharp.Routing.Shape): A small module to read shapefiles for use in routing and rendering with OsmSharp. Just converts shapfiles to the internal OpenStreetMap data model.
+* [OsmSharp.Service.Routing](https://github.com/OsmSharp/OsmSharp.Service.Routing): A routing webservice with self-hosting or as a dependency in an existing web application.

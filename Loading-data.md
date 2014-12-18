@@ -11,7 +11,8 @@ var tagsIndex = new TagsTableCollectionIndex(); // creates a tagged index.
 
 // read from the OSM-stream.
 var graph = new DynamicGraphRouterDataSource<LiveEdge>(tagsIndex);
-var target = new LiveGraphOsmStreamTarget(graph, new OsmRoutingInterpreter(), tagsIndex);
+var target = new LiveGraphOsmStreamTarget(graph, new OsmRoutingInterpreter(), 
+     tagsIndex);
 target.RegisterSource(source);
 target.Pull();
 

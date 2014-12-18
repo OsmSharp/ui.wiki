@@ -1,5 +1,7 @@
 Routing is native to OsmSharp and one of the core features. We recommend using OpenStreetMap-data and most of the examples are based on this but you can also use [any shapefile as a source](https://github.com/OsmSharp/OsmSharp.Routing.Shape/wiki).
 
+This sample just loads an OpenStreetMap PBF file straight from disk.
+
 ```csharp
 // THIS SAMPLE NEEDS THE OsmSharp Nuget PACKAGE.
 
@@ -23,3 +25,5 @@ var route = router.Calculate(Vehicle.Car, resolved1, resolved2);
 // 3: ...
 route.SaveAsGpx(new FileInfo("route.gpx").OpenWrite());
 ```
+
+Do not use this routing flavour on mobile, for this you will need to pre-process and create an optimized routing graph. This sample also processes the OpenStreetMap-data from scratch. There is also the option to create a memory-dump of the routing graph.

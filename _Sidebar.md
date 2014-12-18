@@ -5,3 +5,4 @@
   - [[Streaming]]
 1. **Routing**
   - [[A getting started example]]
+  - [[Loading data]]

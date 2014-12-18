@@ -27,5 +27,3 @@ OsmSharp is not just the core project alone there are some related project here 
 # Documentation
 
 Documentation is sparse at the moment. Documentation can be written on-demand. There is also a repository of samples to get you started: [OsmSharp.Samples](https://github.com/OsmSharp/OsmSharp.Samples)
-
-[A simple routing sample]

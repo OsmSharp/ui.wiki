@@ -16,7 +16,7 @@ All platforms have similar features except for Windows Phone. On Windows Phone n
 
 ## Related projects
 
-OsmSharp is not just the code project alone there are some related project here on GitHub:
+OsmSharp is not just the core project alone there are some related project here on GitHub:
 
 * [OsmSharp.Service.Tiles](https://github.com/OsmSharp/OsmSharp.Service.Tiles): A tile rendering webservice with self-hosting or as a dependency in a web application.
 * [GTFS](https://github.com/OsmSharp/GTFS): A module for reading/writing [GTFS](https://developers.google.com/transit/gtfs/). This is a preparation for the upcoming release of a public transit routing module.

@@ -24,4 +24,4 @@ var route = router.Calculate(Vehicle.Car, resolved1, resolved2);
 route.SaveAsGpx(new FileInfo("route.gpx").OpenWrite());
 ```
 
-Do not use this routing flavour on mobile, for this you will need to pre-process and create an optimized routing graph. This sample also processes the OpenStreetMap-data from scratch. There is also the option to create a memory-dump of the routing graph in the form of an OsmSharp-routing file. You can use the [OsmSharpDataProcessor](https://github.com/OsmSharp/OsmSharpDataProcessor/wiki) for this.
+For larger areas you may notice this is not a very efficient way of loading the data. There is also the option to create a memory-dump of the routing graph in the form of an OsmSharp-routing file, a prerequisite for mobile. You can use the [OsmSharpDataProcessor](https://github.com/OsmSharp/OsmSharpDataProcessor/wiki) for this.

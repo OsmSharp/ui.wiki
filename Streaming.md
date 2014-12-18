@@ -6,7 +6,7 @@ OsmSharp uses a streaming model to handle OpenStreetMap data. The OpenStreetMap 
 
 The same model is used to load OpenStreetMap data. Several stream targets exist processing Nodes, Ways and Relations and into a routing graph.
 
-<img src="http://osmsharp.com/sites/default/files/docs/osmsharp-streaming--graph.png"/>
+<img src="http://osmsharp.com/sites/default/files/docs/osmsharp-streaming-graph.png"/>
 
 ### Rendering
 

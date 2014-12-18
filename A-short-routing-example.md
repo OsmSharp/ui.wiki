@@ -1,6 +1,4 @@
-Routing is native to OsmSharp and one of the core features. We recommend using OpenStreetMap-data and most of the examples are based on this but you can also use [any shapefile as a source](https://github.com/OsmSharp/OsmSharp.Routing.Shape/wiki).
-
-This sample just loads an OpenStreetMap PBF file straight from disk.
+Routing is native to OsmSharp and one of the core features. We recommend using OpenStreetMap-data and most of the examples are based on this but you can also use [any shapefile as a source](https://github.com/OsmSharp/OsmSharp.Routing.Shape/wiki). This sample just loads an OpenStreetMap PBF file straight from disk:
 
 ```csharp
 // THIS SAMPLE NEEDS THE OsmSharp Nuget PACKAGE.

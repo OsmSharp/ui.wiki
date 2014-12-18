@@ -6,3 +6,8 @@
 1. **Routing**
   - [[A getting started example]]
   - [[Loading a routing graph]]
+  - [[Serializing a routing graph]]
+1. **Rendering**
+  - [[A getting started example]]
+  - [[Loading data for rendering]]
+  - [[Serializing data for rendering]]

@@ -12,7 +12,7 @@ As much code as possible in OsmSharp has been made portable but some parts have 
 
 <img src="http://osmsharp.com/sites/default/files/docs/osmsharp-dependency-tree.png"/>
 
-All platforms have similar features except for Windows Phone. On Windows Phone no rendering has been implemented yes.
+All platforms have similar features except for Windows Phone. On Windows Phone no rendering has been implemented yet.
 
 ## Related projects
 

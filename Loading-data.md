@@ -17,7 +17,7 @@ var target = new LiveGraphOsmStreamTarget(graph, new OsmRoutingInterpreter(),
 target.RegisterSource(source);
 target.Pull();
 
-// the graph now contains all nodes and vertices needed for routing.
+// the graph now contains all edges and vertices needed for routing.
 ```
 
 For most usecases however OsmSharp will do this behind the scenes. When you want to customize the routing graph, add new data or remove existing data, this above code can help you do this. If you want to create a router instance from the graph use the following code:

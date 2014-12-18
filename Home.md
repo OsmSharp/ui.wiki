@@ -26,4 +26,12 @@ OsmSharp is not just the core project alone there are some related project here 
 
 # Documentation
 
-Documentation is sparse at the moment. Documentation can be written on-demand. There is also a repository of samples to get you started: [OsmSharp.Samples](https://github.com/OsmSharp/OsmSharp.Samples)
+Documentation is sparse at the moment. Documentation can be written on-demand. There is a repository of samples to get you started, [OsmSharp.Samples](https://github.com/OsmSharp/OsmSharp.Samples), and a small amount of documentation:
+
+1. [[Home]]
+1. **Data Processing**
+  - [[OpenStreetMap data model]]
+  - [[Streaming]]
+1. **Routing**
+  - [[A getting started example]]
+  - [[Loading a routing graph]]

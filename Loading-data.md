@@ -6,7 +6,8 @@ A code sample loading data into a simple in-memory routing graph would like this
 
 ```csharp
 // build the source.
-var source = new PBFOsmStreamSource(new FileInfo("your-region.osm.pbf").OpenRead());
+var source = new PBFOsmStreamSource(
+     new FileInfo("your-region.osm.pbf").OpenRead());
 var tagsIndex = new TagsTableCollectionIndex(); // creates a tagged index.
 
 // read from the OSM-stream.

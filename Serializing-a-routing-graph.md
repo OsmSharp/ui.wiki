@@ -42,3 +42,5 @@ using (var inputStream = new FileInfo(@"path\to\youroutputfile.routing").OpenRea
    var router = Router.CreateLiveFrom(inputStream, new OsmRoutingInterpreter());
 }
 ```
+
+You can also use the [OsmSharp data processing tool](https://github.com/OsmSharp/OsmSharpDataProcessor) to create routing files without writing a single line of code. Check the [documentation](https://github.com/OsmSharp/OsmSharpDataProcessor/wiki).

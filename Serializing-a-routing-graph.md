@@ -3,15 +3,18 @@ A routing graph in OsmSharp can be loaded directly from a [shapefile](https://gi
 A small codesample write a graph to disk:
 
 ```csharp
-using (var inputStream = new FileInfo(@"path\to\yourfile.osm.pbf").OpenRead())
+using (var inputStream = 
+   new FileInfo(@"path\to\yourfile.osm.pbf").OpenRead())
 {
-   using (var outputStream = new FileInfo(@"path\to\youroutputfile.routing").OpenWrite())
+   using (var outputStream = 
+      new FileInfo(@"path\to\youroutputfile.routing").OpenWrite())
    {
       // build graph.
       var source = new PBFOsmStreamSource(inputStream);
       var tagsIndex = new TagsTableCollectionIndex();
       var memoryData = new DynamicGraphRouterDataSource<LiveEdge>(tagsIndex);
-      var targetData = new LiveGraphOsmStreamTarget(memoryData, new OsmRoutingInterpreter(), tagsIndex);
+      var targetData = new LiveGraphOsmStreamTarget(memoryData, 
+          new OsmRoutingInterpreter(), tagsIndex);
       targetData.RegisterSource(source);
       targetData.Pull();
 
@@ -29,7 +32,8 @@ To read the graph again use this code:
 ```csharp
 // read graph from disk and create a router instance.
 var routingSerializer = new LiveEdgeFlatfileSerializer();
-using (var inputStream = new FileInfo(@"path\to\youroutputfile.routing").OpenRead())
+using (var inputStream = 
+   new FileInfo(@"path\to\youroutputfile.routing").OpenRead())
 {
    var deserializedGraph = routingSerializer.Deserialize(inputStream, false);
 
@@ -37,7 +41,8 @@ using (var inputStream = new FileInfo(@"path\to\youroutputfile.routing").OpenRea
 }
 
 // .. even shorter
-using (var inputStream = new FileInfo(@"path\to\youroutputfile.routing").OpenRead())
+using (var inputStream = 
+   new FileInfo(@"path\to\youroutputfile.routing").OpenRead())
 {
    var router = Router.CreateLiveFrom(inputStream, new OsmRoutingInterpreter());
 }

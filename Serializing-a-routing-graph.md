@@ -3,9 +3,9 @@ A routing graph in OsmSharp can be loaded directly from a [shapefile](https://gi
 A small codesample to load and write a graph to disk:
 
 ```csharp
-using (var inputStream = new FileInfo(@"D:\OSM\bin\kempen-big.osm.pbf").OpenRead())
+using (var inputStream = new FileInfo(@"path\to\yourfile.osm.pbf").OpenRead())
 {
-   using (var outputStream = new FileInfo(@"D:\OSM\bin\kempen-big.osm.pbf.routing").OpenWrite())
+   using (var outputStream = new FileInfo(@"path\to\youroutputfile.routing").OpenWrite())
    {
       // build graph.
       var source = new PBFOsmStreamSource(inputStream);

@@ -1,4 +1,4 @@
-A routing graph in OsmSharp can be loaded directly from a [shapefile](https://github.com/OsmSharp/OsmSharp.Routing.Shape) or a raw [[Loading-a-routing-graph|OpenStreetMap-data]] file but when reusing the same data over and over again it's best to let OsmSharp write the routing graph to disk. This will greatly reduces startup time and can enable routing on mobile devices.
+A routing graph in OsmSharp can be loaded directly from a [shapefile](https://github.com/OsmSharp/OsmSharp.Routing.Shape) or a raw [[OpenStreetMap-data|Loading-a-routing-graph]] file but when reusing the same data over and over again it's best to let OsmSharp write the routing graph to disk. This will greatly reduces startup time and can enable routing on mobile devices.
 
 A small codesample write a graph to disk:
 

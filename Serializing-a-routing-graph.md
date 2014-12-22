@@ -1,6 +1,8 @@
 A routing graph in OsmSharp can be loaded directly from a [shapefile](https://github.com/OsmSharp/OsmSharp.Routing.Shape) or a raw [[OpenStreetMap-data|Loading-a-routing-graph]] file but when reusing the same data over and over again it's best to let OsmSharp write the routing graph to disk. This will greatly reduces startup time and can enable routing on mobile devices.
 
-A small codesample write a graph to disk:
+You can use the [OsmSharp data processing tool](https://github.com/OsmSharp/OsmSharpDataProcessor) to create routing files without writing a single line of code. Check the [documentation](https://github.com/OsmSharp/OsmSharpDataProcessor/wiki).
+
+Doing this using OsmSharp in your own projects is also possible. A small codesample write a graph to disk:
 
 ```csharp
 using (var inputStream = 
@@ -47,5 +49,3 @@ using (var inputStream =
    var router = Router.CreateLiveFrom(inputStream, new OsmRoutingInterpreter());
 }
 ```
-
-You can also use the [OsmSharp data processing tool](https://github.com/OsmSharp/OsmSharpDataProcessor) to create routing files without writing a single line of code. Check the [documentation](https://github.com/OsmSharp/OsmSharpDataProcessor/wiki).

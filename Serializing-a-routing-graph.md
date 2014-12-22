@@ -29,7 +29,7 @@ using (var inputStream =
 }
 ```
 
-To read the graph again use this code:
+To load the graph again:
 
 ```csharp
 // read graph from disk and create a router instance.
@@ -39,7 +39,8 @@ using (var inputStream =
 {
    var deserializedGraph = routingSerializer.Deserialize(inputStream, false);
 
-   var router = Router.CreateLiveFrom(deserializedGraph, new OsmRoutingInterpreter());
+   var router = Router.CreateLiveFrom(deserializedGraph, 
+     new OsmRoutingInterpreter());
 }
 
 // .. even shorter

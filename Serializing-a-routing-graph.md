@@ -1,6 +1,6 @@
 A routing graph in OsmSharp can be loaded directly from a [shapefile](https://github.com/OsmSharp/OsmSharp.Routing.Shape) or a raw [[Loading-a-routing-graph|OpenStreetMap-data]] file but when reusing the same data over and over again it's best to let OsmSharp write the routing graph to disk. This will greatly reduces startup time and can enable routing on mobile devices.
 
-A small codesample to load and write a graph to disk:
+A small codesample write a graph to disk:
 
 ```csharp
 using (var inputStream = new FileInfo(@"path\to\yourfile.osm.pbf").OpenRead())
@@ -24,3 +24,21 @@ using (var inputStream = new FileInfo(@"path\to\yourfile.osm.pbf").OpenRead())
 }
 ```
 
+To read the graph again use this code:
+
+```csharp
+// read graph from disk and create a router instance.
+var routingSerializer = new LiveEdgeFlatfileSerializer();
+using (var inputStream = new FileInfo(@"path\to\youroutputfile.routing").OpenRead())
+{
+   var deserializedGraph = routingSerializer.Deserialize(inputStream, false);
+
+   var router = Router.CreateLiveFrom(deserializedGraph, new OsmRoutingInterpreter());
+}
+
+// .. even shorter
+using (var inputStream = new FileInfo(@"path\to\youroutputfile.routing").OpenRead())
+{
+   var router = Router.CreateLiveFrom(inputStream, new OsmRoutingInterpreter());
+}
+```

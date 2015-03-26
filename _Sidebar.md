@@ -1,5 +1,6 @@
 ## Getting Started
 1. [[Home]]
+1. [[Contributing]]
 1. **Data Processing**
   - [[OpenStreetMap data model]]
   - [[Streaming]]
